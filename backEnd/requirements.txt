@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+pillow
+google-genai
+pydantic
+python-dotenv
+sqlalchemy
+
+
+google-genai
+python-dotenv
+pillow
